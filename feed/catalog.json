@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-20T10:16:20Z",
-  "latest_app_version": "0.92a",
-  "release_summary": "Beta v0.92a: Corrected Proprietary Source-Available license text in About dialog, fixed Graphics Prompt-Optimization -> Image Engine follow-up routing & [PASS] failover, plus all v0.92 Live Update, Access Permissions, MCP Bridge & Restore Defaults upgrades.",
-  "download_url": "https://github.com/bm069au/fairybread/releases/download/v0.92a-beta/Fairybread_v0.92a_beta_Win_x64_Setup.zip",
+  "updated_at": "2026-11-22T10:00:00Z",
+  "latest_app_version": "0.93",
+  "release_summary": "v0.93: Guided Setup Wizard & Selective Backup Restore, All-in-One OpenRouter Hybrid Hub, 3-Layer Live Cost Tickers (Per-Provider, Image & Voice), Live Weather Radar Maps, $0.00 Free-Agent Local Memory Recall, Natural Multi-Turn Rapport, Pure Steer/Queue, Amber Cutoff Chips, 1-Click Update-Only Hot-Reboot Installer & Community Contributors.",
+  "download_url": "https://github.com/bm069au/fairybread/releases/download/v0.93/Fairybread_v0.93_Win_x64_Setup.exe",
   "release_page_url": "https://github.com/bm069au/fairybread/releases/latest",
-  "installer_sha256": "e7513d1e869938e9b65d519a04b096044b6844a7d9f7a6c571a9c0fc3c6283df",
+  "installer_sha256": "439801df35d691141573e55af13ba0cb7a50d6932b90edf0f78e09ede5679f43",
   "model_token_rates_per_1m": {
     "gemini-4-neon": [
       0.5,
@@ -211,11 +211,11 @@
       "billing_note": "Prepaid top-up or card-backed; set a Monthly Usage Limit in DeepInfra Billing."
     },
     "groq": {
-      "default_model": "llama-3.3-70b-versatile",
+      "default_model": "openai/gpt-oss-120b",
       "suggested_models": [
-        "llama-3.3-70b-versatile",
-        "llama-3.1-8b-instant",
-        "qwen/qwen3.8-27b"
+        "openai/gpt-oss-120b",
+        "qwen/qwen3.8-27b",
+        "openai/gpt-oss-20b"
       ],
       "key_url": "https://console.groq.com/keys",
       "billing_note": "Free tier with strict per-minute TPM limits."
