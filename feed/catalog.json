@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-23T06:55:00Z",
-  "latest_app_version": "0.94",
-  "release_summary": "v0.94: OpenAI Flagship Graphics (gpt-image-2.6-sunburst/flare & Pixel-Anchored Edits), Light vs. Deeper Chat Profiles with OpenRouter Translation & Vision, 3D Audio-Reactive Voice Avatar, Auto-Save Settings, Soft Tangents & Humor, Weather Radar Geocoding/HUD Fixes, Setup Wizard First-Run Fix & External Bridge CLI Scan.",
-  "download_url": "https://github.com/bm069au/fairybread/releases/download/v0.94/Fairybread_v0.94_Win_x64_Setup.exe",
+  "updated_at": "2026-12-02T13:45:00Z",
+  "latest_app_version": "0.96",
+  "release_summary": "v0.96 Unified Release: Single unified repository & build (retired two-edition split; in-app Access Policy switch), Token Streaming + Wire/Semantic Heartbeat protecting 10+ min Deep Thinking/Synthesis, Objective Capability Ceilings (no silent low-tier downgrades on complex coding), Autonomous Mid-Stream Continuation + AST validation, 2-Model Watcher Panel, Live 10 Hz Seat Telemetry with Per-Seat Escape Hatches & Route Health Inspector.",
+  "download_url": "https://github.com/bm069au/fairybread/releases/latest",
   "release_page_url": "https://github.com/bm069au/fairybread/releases/latest",
-  "installer_sha256": "2d7bda75d6006ee2d3f43a5dc30e060aff2d21a3b0f24ece96b7ccb6348d81be",
+  "installer_sha256": "",
   "model_token_rates_per_1m": {
     "gemini-4-carbon": [
       2.0,

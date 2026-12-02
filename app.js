@@ -21,6 +21,20 @@ const LEGACY_KEYS_TO_CLEAR = [
 
 const DEFAULT_NEWS = [
   {
+    id: 'news-v096-release',
+    title: 'Fairybread v0.96 Unified Release: Streaming Wire/Semantic Heartbeat, Capability Ceilings, Autonomous Continuation & 2-Watcher Panel',
+    tag: 'Release v0.96',
+    date: '2026-12-02',
+    author: 'Brett Martin Moore (bm069au)',
+    body: `Fairybread v0.96 marks our transition to a single unified repository & release (retiring the legacy two-edition split) and introduces a complete streaming and resilience overhaul:
+
+• Token Streaming + Wire/Semantic Heartbeat: All 5 core providers (OpenAI, Gemini, Groq, Cohere, Mistral) stream token-by-token over per-attempt monitored httpx transports with immediate socket abort on Cancel/Switch. Long 10–15+ minute deep-thinking and synthesis runs stay protected while blackholed connections and truncated EOF drops are caught immediately.
+• Objective Model Capability Matrix & Hard Floors: Models are gated by domain capability tiers (reasoning, coding, architecture, synthesis, tooling). Low-tier fast chat routes are strictly excluded from high-need coding or architecture turns rather than silently degrading answer quality.
+• Autonomous Mid-Stream Continuation & Same-Family Step-Down: Dropped streams preserve clean checkpoint anchors, step down within the same frontier family first, validate seams (including Python code fence/AST integrity and macro-loop scrubbing), and continue seamlessly without manual prompt blocking.
+• Advisory 2-Model Top-Tier Watcher Panel: Ambiguous high-stakes stalls consult two independent frontier Watcher models (consensus/advisory verdicts: HEALTHY, WARN, RESTART, STEP_DOWN, AXE) backed by hysteresis and anti-storm rate limits.
+• Live 10 Hz Seat Telemetry, Per-Seat Escape Hatches & Route Health Inspector: Parallel Operations Bar popovers display real-time seat states, tok/s throughput, thinking/output tokens, stall countdowns, and one-click controls (Switch AI, Step Down Model, Keep Waiting +5m, Skip Seat, Stop All), plus a Route Health & Circuit Breakers inspector in Options.`,
+  },
+  {
     id: 'news-v094-release',
     title: 'Fairybread v0.94: OpenAI Flagship Graphics, Deeper Chat Profiles, 3D Voice Avatar & Setup Wizard Fix',
     tag: 'Release v0.94',
@@ -65,21 +79,19 @@ I built Fairybread to fix three things permanently:
 Have a feature idea or noticed something we missed? Post it on our GitHub Community Forum (github.com/bm069au/fairybread/discussions)—useful suggestions adopted into Fairybread are credited inside the app under About -> Community Contributors.`,
   },
   {
-    id: 'news-dev-split-2026-11-19',
-    title: 'Public vs. Developer Editions: Why Live Self-Modification is Restricted to Developer Builds',
+    id: 'news-unified-release-2026-12-02',
+    title: 'Single Unified Release Model: Why We Retired the Two-Edition Split',
     tag: 'Architecture & Safety',
-    date: '2026-11-19',
+    date: '2026-12-02',
     author: 'Brett Martin Moore (bm069au)',
-    body: `A quick note on the architectural difference between the standard Public Edition and the internal Developer Edition of Fairybread:
+    body: `As of Fairybread v0.96, the separate Public vs. Developer Edition repositories and dual-build split have been retired (the legacy private dev repository bm069au/fairybread-dev is archived).
 
-In Public releases, your AI Council has full access to 100% local Shared Memory, Agent Mail, and autonomous reasoning in Experimental Mode, while live autonomous self-modification of the underlying Python codebase is disabled.
+Every installation now runs from one unified codebase (bm069au/fairybread):
+1. In-App Access Policy Switch: Developer / Self-Patch permissions (allow_self_patch) and explicit ^/autopatch / Propose Self-Patch workflows are controlled cleanly through local Access Policy and Options switches rather than maintaining two separate versions.
+2. Consistent Verification & Faster Fixes: All streaming, telemetry, capability routing, and safety updates land in one canonical build tested by the full automated regression suite.
+3. Local Control & Licensing: Installations retain 100% local Shared Memory, Ed25519 / SHA-256 verification tools, and the Proprietary Source-Available Donationware license (free up to 2 seats; corporate license for > 2 seats).
 
-There are two vital reasons for this:
-1. Stability & Security: Allowing public installations to rewrite their own codebase autonomously across thousands of PCs would produce unverified, divergent builds that could bypass safety checks or break local environments.
-2. Licensing & Cryptographic Integrity: Keeping public builds immutable preserves Ed25519 / SHA-256 verification and the Proprietary Source-Available license.
-
-How to contribute improvements:
-If you spot a bug or your Experimental Mode Council drafts a solid improvement, post the idea or diff on GitHub Discussions (github.com/bm069au/fairybread/discussions) or email bm069au@gmail.com. Accepted contributions are tested against the full regression suite and credited under About -> Community Contributors.`,
+Have a suggestion or improvement? Post it on GitHub Discussions (github.com/bm069au/fairybread/discussions) or email bm069au@gmail.com.`,
   },
   {
     id: 'news-themes-2026-11-22',
@@ -813,7 +825,7 @@ async function autoUpdateLatestRelease() {
     const cleanTag = rawTag.replace(/-beta$/i, '');
 
     // Never downgrade if fetched release tag is older than the currently published baseline
-    const currentSiteVersion = 'v0.94';
+    const currentSiteVersion = 'v0.96';
     if (compareVersionTags(cleanTag, currentSiteVersion) < 0) {
       return;
     }
@@ -822,11 +834,11 @@ async function autoUpdateLatestRelease() {
     const installerAsset =
       assets.find((a) => {
         const n = a.name.toLowerCase();
-        return !n.includes('developer') && n.endsWith('.exe') && n.includes('setup');
+        return n.endsWith('.exe') && n.includes('setup');
       }) ||
       assets.find((a) => {
         const n = a.name.toLowerCase();
-        return !n.includes('developer') && n.endsWith('.zip') && (n.includes('setup') || n.includes('installer') || n.includes('win'));
+        return n.endsWith('.zip') && (n.includes('setup') || n.includes('installer') || n.includes('win'));
       }) ||
       assets.find((a) => {
         const n = a.name.toLowerCase();
