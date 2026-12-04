@@ -25,6 +25,7 @@
 
       <nav class="main-nav" id="mainNav">
         <button class="nav-btn active" data-tab="home" onclick="switchTab('home')">🏠 Home</button>
+        <button class="nav-btn" data-tab="features" onclick="switchTab('features')">✨ Features</button>
         <button class="nav-btn" data-tab="guide" onclick="switchTab('guide')">📖 Help &amp; Guide</button>
         <button class="nav-btn" data-tab="news" onclick="switchTab('news')">📰 News</button>
         <button class="nav-btn" data-tab="themes" onclick="switchTab('themes')">🎨 Color Themes</button>
@@ -224,6 +225,70 @@
     </section>
 
     <!-- ================= TAB: HELP & USER GUIDE ================= -->
+    <!-- ================= TAB: FEATURES ================= -->
+    <section id="tab-features" class="tab-section">
+      <div class="section-header-row" style="margin-bottom: 18px;">
+        <div>
+          <h2 class="section-heading" style="margin: 0 0 6px 0;">✨ Complete Fairybread Feature List (v0.96d)</h2>
+          <p class="muted-sub">Every capability built into Fairybread — 100% local-first, AES-256 + DPAPI encrypted, with zero platform subscriptions.</p>
+        </div>
+      </div>
+
+      <div class="compare-table-wrap" style="padding: 18px 22px;">
+        <h3>1. Multi-AI Team, OpenRouter &amp; Orchestration</h3>
+        <ul>
+          <li><strong>Direct BYO API Keys + OpenRouter Hub:</strong> Run <strong>OpenAI, Gemini, DeepSeek, Claude, Mistral, Groq, Qwen, Cohere, Cerebras, xAI</strong>, <strong>OpenRouter (300+ models)</strong>, and <strong>local Ollama</strong> models side by side in one window.</li>
+          <li><strong>Peer Deliberation &amp; Smart Routing:</strong> Multi-round peer critique &amp; synthesis with collapsible deliberation cards, or fast 1-AI routing with per-tab overrides for rounds, thinking depth, and memory window.</li>
+          <li><strong>Resilient Streaming &amp; Failover:</strong> Automatic stall detection, mid-stream continuation, and cross-provider/model failover.</li>
+          <li><strong>Live Steering, Queueing &amp; Parallel Queries:</strong> Steer an active turn mid-flight, queue follow-ups, or fire parallel queries while another turn is running.</li>
+          <li><strong>Live Spend &amp; Billing Ledger:</strong> Real-time per-provider token &amp; dollar tracking per conversation, per resettable cycle, and cumulatively, plus live account balance checks.</li>
+        </ul>
+
+        <h3>2. Workspace, Parallel Tabs &amp; Customizable Sidebar</h3>
+        <ul>
+          <li><strong>True Parallel Multi-Tab Execution:</strong> Start a job, click <strong>+ New Conversation</strong>, or switch chats/Projects — background jobs keep running instead of being killed.</li>
+          <li><strong>Status-Grouped Sidebar:</strong> Organizes conversations into <strong>Running</strong>, <strong>Unread</strong> (bright green indicator dot), <strong>Projects</strong>, <strong>Idle</strong>, and <strong>Archived</strong>.</li>
+          <li><strong>Movable Sidebar with <code>Alt+Drag</code> Memory:</strong> Click-drag the divider (200–520px) for temporary resizing, <strong><code>Alt+Drag</code></strong> to save your preferred default width, and <strong><code>Alt+Double-Click</code></strong> to reset to 275px.</li>
+          <li><strong>Projects, Folders &amp; Drag-and-Drop:</strong> Group chats into Projects, attach local folders (with strict <code>M:</code> drive protection), pin, rename, duplicate, or export transcripts.</li>
+        </ul>
+
+        <h3>3. Graphics, Video &amp; Live Weather Radar</h3>
+        <ul>
+          <li><strong>1-Pass &amp; 2-Specialist Graphic Pipelines:</strong> Generate high-res images via cloud renderers or <strong>local image/video servers (ComfyUI / Automatic1111)</strong> with inline previews and multi-draft selection.</li>
+          <li><strong>Drag-and-Drop &amp; Clipboard Vision:</strong> Paste screenshots (<code>Ctrl+V</code>) or drop images and documents (<code>.txt</code>, <code>.md</code>, <code>.pdf</code>, <code>.docx</code>, code, CSV, JSON).</li>
+          <li><strong>Built-In Live Weather &amp; Radar App:</strong> Interactive OpenStreetMap + RainViewer live radar PNG cards and 7-day forecasts rendered inline.</li>
+        </ul>
+
+        <h3>4. Voice, Audio &amp; 3D GPU Avatar</h3>
+        <ul>
+          <li><strong>Full Voice Conversation &amp; Dictation:</strong> Push-to-talk and live hands-free voice mode with barge-in support, noise/filler filtering, and <strong>Deepgram / Cartesia</strong> TTS.</li>
+          <li><strong>3D Cartoon Voice Avatar Stage:</strong> Optional GPU/NVIDIA-accelerated animated 3D character window with customizable shapes and palettes.</li>
+        </ul>
+
+        <h3>5. Automations &amp; Two-Way MCP Plugins</h3>
+        <ul>
+          <li><strong>Built-In Automations Scheduler:</strong> Run recurring prompts (hourly, daily, or weekly) in background tabs — even while minimized to the system tray — with crash recovery and missed-sleep coalescing.</li>
+          <li><strong>Service Connectors:</strong> Built-in integrations for <strong>Jellyfin, Plex, TMDB, Home Assistant, GitHub, Brave Search</strong>, and <strong>Custom REST APIs</strong>.</li>
+          <li><strong>Inbound MCP (Foreman Mode):</strong> Link <strong>Google Antigravity, ChatGPT Desktop, Claude Desktop</strong>, or <strong>Grok</strong> directly to Fairybread.</li>
+          <li><strong>Outbound MCP Client:</strong> Connect Fairybread straight to external <strong>stdio</strong> and <strong>HTTP/SSE MCP tool servers</strong> with live tool discovery.</li>
+        </ul>
+
+        <h3>6. Security, Backup, Move Folders &amp; Rescue</h3>
+        <ul>
+          <li><strong>AES-256 + Windows DPAPI Encryption:</strong> API keys and service secrets are encrypted locally in the Windows DPAPI Vault and AES-256 encrypted in portable backups.</li>
+          <li><strong>Selective Backup, Move Folders &amp; Guided Setup Rescue:</strong> Back up keys and data, move your data/experimental folders to any drive, and run full rescue/restore directly from the Guided Setup Wizard or installer.</li>
+          <li><strong>100% Local Memory Palace, No-History &amp; Tangent Modes:</strong> SQLite durable memory on your own drive, plus one-click off-the-record <strong>No-History</strong> and clean-slate <strong>Tangent</strong> modes.</li>
+        </ul>
+
+        <h3>7. Experimental Mode, Self-Patching &amp; Themes</h3>
+        <ul>
+          <li><strong>Experimental / Idle Mode:</strong> Isolated RAM-only workshop where AIs converse autonomously and leave file-linked notes in <strong>Agent Mail</strong>.</li>
+          <li><strong>Autopatch &amp; Hot-Reboot Watchdog:</strong> Sandbox-isolated self-patching with <code>py_compile</code> + <code>unittest</code> preflight gates and automatic hot-rebooting.</li>
+          <li><strong>Themes, Custom Backdrops &amp; System Tray:</strong> Dark/Light/custom themes, washed-out custom background images, minimize/close to tray, and desktop/email alerts.</li>
+        </ul>
+      </div>
+    </section>
+
     <section id="tab-guide" class="tab-section">
       <div class="section-header-row">
         <div>
